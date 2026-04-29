@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "openscreen",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "734877394201dcfcc786b3c8ea057b7607a56993",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/openscreen@734877394201dcfcc786b3c8ea057b7607a56993",
+        "Description": "第三方软件openscreen，Open Screen Protocol实现库"
+    }
+]
